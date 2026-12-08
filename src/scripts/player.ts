@@ -126,10 +126,12 @@ function initPlayer(): void {
   let speakerTimeline: SpeakerSegment[] = [];
 
   /**
-   * Les micro-silences de la diarisation feraient clignoter les pastilles : on
-   * garde une personne allumée un court instant après sa dernière syllabe.
+   * Moitié de la durée du fondu des pastilles (500 ms, voir PlayerScreen.astro).
+   * En avançant les bornes d'autant, le fondu est centré sur le début et la fin
+   * de chaque prise de parole : il masque l'imprécision de la diarisation sans
+   * rallonger l'affichage.
    */
-  const SPEAKER_HOLD_SECONDS = 0.6;
+  const SPEAKER_LEAD_SECONDS = 0.25;
 
   /**
    * Va chercher la diarisation de l'épisode. En cas d'échec (fichier absent,
@@ -168,7 +170,7 @@ function initPlayer(): void {
       renderHosts(currentEpisode.hosts);
       return;
     }
-    const speaking = getSpeakersAt(speakerTimeline, audio.currentTime, SPEAKER_HOLD_SECONDS);
+    const speaking = getSpeakersAt(speakerTimeline, audio.currentTime, SPEAKER_LEAD_SECONDS);
     renderHosts(speaking.length > 0 ? speaking : []);
   };
 

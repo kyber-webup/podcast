@@ -41,7 +41,7 @@ découpage est alors un simple rectangle, comme avant. */}
             data-host={host}
             data-active={hosts.includes(host) ? "true" : "false"}
             aria-hidden={hosts.includes(host) ? undefined : "true"}
-            class="min-w-12 bg-screen-ink/25 px-1 text-center text-2xs font-bold text-gray-900 uppercase data-[active=true]:bg-screen-ink"
+            class="min-w-12 bg-screen-ink/25 px-1 text-center text-2xs font-bold text-gray-900 uppercase transition-colors duration-500 ease-in-out data-[active=true]:bg-screen-ink"
           >
             {host}
           </li>

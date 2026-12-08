@@ -51,16 +51,19 @@ export function listSpeakers(segments: SpeakerSegment[]): string[] {
 /**
  * Qui parle à l'instant `time`.
  *
- * `holdSeconds` prolonge chaque segment après sa fin : sans ce délai de garde,
- * les micro-silences de la diarisation feraient clignoter les pastilles.
+ * `leadSeconds` avance les deux bornes du segment d'autant. Le fondu de la
+ * pastille (500 ms) est ainsi centré sur chaque borne : il commence une
+ * demi-durée avant et se termine une demi-durée après. La fenêtre d'affichage
+ * garde donc exactement la durée du segment — on masque l'imprécision des
+ * bornes au lieu d'allonger la prise de parole.
  */
-export function getSpeakersAt(timeline: SpeakerSegment[], time: number, holdSeconds = 0): string[] {
+export function getSpeakersAt(timeline: SpeakerSegment[], time: number, leadSeconds = 0): string[] {
   const active: string[] = [];
   for (const segment of timeline) {
-    if (segment.start > time) {
+    if (segment.start - leadSeconds > time) {
       break; // trié par début : les suivants commencent encore plus tard
     }
-    if (time < segment.end + holdSeconds && !active.includes(segment.speaker)) {
+    if (time < segment.end - leadSeconds && !active.includes(segment.speaker)) {
       active.push(segment.speaker);
     }
   }

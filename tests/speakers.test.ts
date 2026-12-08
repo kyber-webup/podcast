@@ -65,12 +65,15 @@ describe("getSpeakersAt", () => {
     expect(getSpeakersAt(timeline, 15)).toEqual(["Nathan"]);
   });
 
-  it("prolonge un segment du délai de garde", () => {
-    expect(getSpeakersAt(timeline, 20.3, 0.5)).toEqual(["Nathan"]);
-    expect(getSpeakersAt(timeline, 20.3)).toEqual([]);
+  it("avance les deux bornes sans changer la durée affichée", () => {
+    // Nathan parle de 10 à 20 ; avancé de 0,25 s, il s'affiche de 9,75 à 19,75.
+    expect(getSpeakersAt(timeline, 9.8, 0.25)).toEqual(["Bryan", "Nathan"]);
+    expect(getSpeakersAt(timeline, 9.8)).toEqual(["Bryan"]);
+    expect(getSpeakersAt(timeline, 19.8, 0.25)).toEqual([]);
+    expect(getSpeakersAt(timeline, 19.8)).toEqual(["Nathan"]);
   });
 
   it("ne renvoie personne dans un silence", () => {
-    expect(getSpeakersAt(timeline, 25, 0.5)).toEqual([]);
+    expect(getSpeakersAt(timeline, 25, 0.25)).toEqual([]);
   });
 });
