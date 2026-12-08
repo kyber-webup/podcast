@@ -3,8 +3,12 @@
 // les fiches d'épisode ne listent que leurs propres animateurs.
 export const TEAM = ["Elia", "Nathan", "Simon", "Mathis", "Leana", "Bryan"];
 
-/** L'équipe, complétée par tout animateur cité dans une fiche mais absent de la liste. */
-export function buildRoster(episodeHosts: string[]): string[] {
-  const extras = episodeHosts.filter((host) => !TEAM.includes(host));
+/**
+ * L'équipe, complétée par toute personne citée dans une fiche d'épisode ou dans
+ * un fichier de diarisation mais absente de la liste ci-dessus (un invité, par
+ * exemple) : sans cela, elle n'aurait pas de pastille sur l'écran.
+ */
+export function buildRoster(names: string[]): string[] {
+  const extras = names.filter((name) => !TEAM.includes(name));
   return [...TEAM, ...new Set(extras)];
 }

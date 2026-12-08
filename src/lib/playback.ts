@@ -14,6 +14,8 @@ export type PlayerEpisode = {
   duration: number;
   audioSrc: string;
   chapters: Chapter[];
+  /** Adresse de la diarisation, absente si l'épisode n'en a pas. */
+  speakerTimelineSrc?: string;
 };
 
 /** F-40 : épisode demandé dans l'URL, sinon le dernier écouté, sinon le plus récent. */

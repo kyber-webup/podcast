@@ -43,4 +43,29 @@ const episodes = defineCollection({
     }),
 });
 
-export const collections = { episodes };
+/**
+ * Diarisation : qui parle quand (hors spec, ajouté en décembre 2026). Un fichier JSON par épisode, nommé
+ * comme sa fiche (`002-ia-quotidien-dev.json`), produit au montage. Facultatif :
+ * un épisode sans fichier allume simplement tous ses animateurs.
+ */
+const speakers = defineCollection({
+  loader: glob({ pattern: "**/*.json", base: "./src/content/speakers" }),
+  schema: z.object({
+    // `duration` et `talk_time` viennent du fichier d'origine : conservés pour
+    // ne pas avoir à le retoucher, inutilisés par le lecteur pour l'instant.
+    duration: z.number().optional(),
+    speakers: z.array(z.string()).default([]),
+    talk_time: z.record(z.string(), z.number()).optional(),
+    segments: z
+      .array(
+        z.object({
+          speaker: z.string().min(1),
+          start: z.number().nonnegative(),
+          end: z.number().nonnegative(),
+        }),
+      )
+      .min(1),
+  }),
+});
+
+export const collections = { episodes, speakers };

@@ -8,6 +8,7 @@ import {
   type PlayerEpisode,
 } from "../lib/playback";
 import { updateEpisodeState, type StoredState } from "../lib/storage";
+import { getSpeakersAt, type SpeakerSegment } from "../lib/speakers";
 import {
   setMediaSessionHandlers,
   setMediaSessionChapterHandlers,
@@ -118,6 +119,59 @@ function initPlayer(): void {
     audio.play().catch(showError);
   };
 
+  /**
+   * Prises de parole de l'épisode en cours, vides tant qu'elles ne sont
+   * pas chargées — ou si l'épisode n'a pas de fichier de diarisation.
+   */
+  let speakerTimeline: SpeakerSegment[] = [];
+
+  /**
+   * Les micro-silences de la diarisation feraient clignoter les pastilles : on
+   * garde une personne allumée un court instant après sa dernière syllabe.
+   */
+  const SPEAKER_HOLD_SECONDS = 0.6;
+
+  /**
+   * Va chercher la diarisation de l'épisode. En cas d'échec (fichier absent,
+   * réseau), on retombe sur le comportement d'avant : tous les animateurs
+   * allumés. L'identifiant évite qu'une réponse tardive n'écrase un épisode
+   * entre-temps changé.
+   */
+  const loadSpeakerTimeline = async (episode: PlayerEpisode): Promise<void> => {
+    speakerTimeline = [];
+    if (!episode.speakerTimelineSrc) {
+      return;
+    }
+    try {
+      const response = await fetch(episode.speakerTimelineSrc);
+      const data: unknown = await response.json();
+      if (!response.ok || !Array.isArray(data) || currentEpisode?.id !== episode.id) {
+        return;
+      }
+      speakerTimeline = data as SpeakerSegment[];
+      renderSpeakingHosts();
+    } catch {
+      speakerTimeline = [];
+    }
+  };
+
+  /**
+   * Allume les personnes qui parlent à cet instant. Hors lecture, ou sans
+   * diarisation, l'écran revient à la présentation d'ensemble : tous les
+   * animateurs de l'épisode.
+   */
+  const renderSpeakingHosts = (): void => {
+    if (!currentEpisode) {
+      return;
+    }
+    if (speakerTimeline.length === 0 || audio.paused) {
+      renderHosts(currentEpisode.hosts);
+      return;
+    }
+    const speaking = getSpeakersAt(speakerTimeline, audio.currentTime, SPEAKER_HOLD_SECONDS);
+    renderHosts(speaking.length > 0 ? speaking : []);
+  };
+
   const renderHosts = (hosts: string[]): void => {
     hostList.querySelectorAll<HTMLElement>("[data-host]").forEach((chip) => {
       const isHost = hosts.includes(chip.dataset.host ?? "");
@@ -211,6 +265,7 @@ function initPlayer(): void {
 
     episodeTitle.textContent = episode.title;
     renderHosts(episode.hosts);
+    void loadSpeakerTimeline(episode);
     document.title = `${episode.title} — ${PODCAST_NAME}`;
 
     const stored = storedState.episodes[episode.id];
@@ -290,10 +345,12 @@ function initPlayer(): void {
     hasStartedCurrentEpisode = true;
     setPlaybackState("playing");
     visualizer.start();
+    renderSpeakingHosts();
   });
   audio.addEventListener("pause", () => {
     setPlaybackState(hasStartedCurrentEpisode ? "paused" : "idle");
     visualizer.stop();
+    renderSpeakingHosts(); // à l'arrêt, l'écran remontre toute l'équipe de l'épisode
     savePosition(audio.currentTime, { force: true }); // F-43
   });
 
@@ -313,6 +370,7 @@ function initPlayer(): void {
     // L'écran et la ligne de chapitre suivent la lecture même pendant un
     // déplacement du curseur : le son, lui, ne s'est pas interrompu.
     updateScreenTime(audio.currentTime);
+    renderSpeakingHosts();
     setActiveChapter(currentEpisode.chapters, getCurrentChapterIndex(currentEpisode.chapters, audio.currentTime));
 
     if (isSeeking) {

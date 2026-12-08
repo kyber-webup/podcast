@@ -60,9 +60,10 @@ Aucune connaissance technique n'est nécessaire pour publier un épisode — seu
 
 1. **Déposer le MP3 dans R2** : tableau de bord Cloudflare → R2 → bucket `podcast-audio` → **Upload**. (Ou en ligne de commande : `npx wrangler r2 object put podcast-audio/<fichier>.mp3 --file <chemin-local> --content-type audio/mpeg --remote`.)
 2. **Créer la fiche de l'épisode** : copie [`docs/episode-template.md`](docs/episode-template.md) vers `src/content/episodes/NNN-slug.md`, et remplis les champs (titre, date, durée, nom du fichier, et éventuellement description, animateurs, chapitres). Le modèle contient des explications pour chaque champ.
-3. **Vérifier avant d'envoyer** : lance `npm run build` sur ta machine. S'il y a une erreur dans la fiche (champ manquant, chapitres incohérents…), le message l'indique clairement, avec le nom du fichier concerné.
-4. **Envoyer** : commite et pousse sur la branche principale (`git add`, `git commit`, `git push`). Le déploiement se fait automatiquement (voir ci-dessous) — pas d'action supplémentaire côté Cloudflare.
-5. **Vérifier en ligne** : une fois le déploiement terminé (quelques minutes), ouvre le site en production et lance la lecture de l'épisode pour confirmer que tout fonctionne.
+3. *Facultatif* — **ajouter la diarisation** : si le montage a produit le fichier « qui parle quand », copie-le dans `src/content/speakers/` en le nommant **exactement comme la fiche** (`002-ia-quotidien-dev.json` pour `002-ia-quotidien-dev.md`). Sur l'écran du lecteur, seules les pastilles des personnes qui parlent s'allument alors, en temps réel. Sans ce fichier, tous les animateurs de l'épisode restent allumés, comme avant.
+4. **Vérifier avant d'envoyer** : lance `npm run build` sur ta machine. S'il y a une erreur dans la fiche (champ manquant, chapitres incohérents…), le message l'indique clairement, avec le nom du fichier concerné.
+5. **Envoyer** : commite et pousse sur la branche principale (`git add`, `git commit`, `git push`). Le déploiement se fait automatiquement (voir ci-dessous) — pas d'action supplémentaire côté Cloudflare.
+6. **Vérifier en ligne** : une fois le déploiement terminé (quelques minutes), ouvre le site en production et lance la lecture de l'épisode pour confirmer que tout fonctionne.
 
 Si la fiche référence un fichier absent de R2 (oubli à l'étape 1, faute de frappe dans `file`), le site ne plantera pas : le lecteur affichera le message d'erreur habituel (« La lecture a échoué », avec un bouton Réessayer) au moment de la lecture.
 

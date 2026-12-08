@@ -5,14 +5,23 @@ import Player from "../components/Player.astro";
 import EpisodeList from "../components/EpisodeList.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { buildRoster } from "../lib/team";
+import { listSpeakers } from "../lib/speakers";
 import type { PlayerEpisode } from "../lib/playback";
 
 const episodes = (await getCollection("episodes")).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const current = episodes[0];
 
+// Diarisation éventuelle, un fichier par épisode (voir src/content/speakers).
+const speakerFiles = await getCollection("speakers");
+const speakersByEpisode = new Map(speakerFiles.map((entry) => [entry.id, entry.data.segments]));
+
 // Maquette : l'écran affiche toute l'équipe, seuls les animateurs de l'épisode
-// en cours sont allumés (voir src/lib/team.ts).
-const roster = buildRoster(episodes.flatMap((episode) => episode.data.hosts));
+// en cours sont allumés (voir src/lib/team.ts). Les personnes connues seulement
+// de la diarisation — un invité, par exemple — y figurent aussi.
+const roster = buildRoster([
+  ...episodes.flatMap((episode) => episode.data.hosts),
+  ...speakerFiles.flatMap((entry) => listSpeakers(entry.data.segments)),
+]);
 
 // En dev, PUBLIC_AUDIO_BASE peut pointer vers public/dev-audio/ (voir README).
 // En production, la route /audio/<fichier> est servie par le Worker.
@@ -28,6 +37,7 @@ const playerEpisodes: PlayerEpisode[] = episodes.map((episode) => ({
   duration: episode.data.duration,
   audioSrc: `${audioBase}/${episode.data.file}`,
   chapters: episode.data.chapters,
+  ...(speakersByEpisode.has(episode.id) ? { speakerTimelineSrc: `/speakers/${episode.id}.json` } : {}),
 }));
 ---
 

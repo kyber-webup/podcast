@@ -1,0 +1,652 @@
+{
+  "duration": 2163.26,
+  "speakers": ["Nathan", "Elia", "Brybry", "Eden"],
+  "talk_time": {
+    "Nathan": 768.1,
+    "Elia": 93.4,
+    "Brybry": 820.6,
+    "Eden": 459.6
+  },
+  "segments": [
+    {
+      "speaker": "Nathan",
+      "start": 17.88,
+      "end": 24.36
+    },
+    {
+      "speaker": "Eden",
+      "start": 24.36,
+      "end": 28.12
+    },
+    {
+      "speaker": "Nathan",
+      "start": 27.9,
+      "end": 32.04
+    },
+    {
+      "speaker": "Eden",
+      "start": 32.12,
+      "end": 55.24
+    },
+    {
+      "speaker": "Brybry",
+      "start": 55.12,
+      "end": 57.88
+    },
+    {
+      "speaker": "Eden",
+      "start": 57.0,
+      "end": 58.12
+    },
+    {
+      "speaker": "Nathan",
+      "start": 58.12,
+      "end": 66.58
+    },
+    {
+      "speaker": "Brybry",
+      "start": 59.7,
+      "end": 60.58
+    },
+    {
+      "speaker": "Eden",
+      "start": 66.72,
+      "end": 69.24
+    },
+    {
+      "speaker": "Elia",
+      "start": 68.24,
+      "end": 69.74
+    },
+    {
+      "speaker": "Nathan",
+      "start": 69.82,
+      "end": 71.64
+    },
+    {
+      "speaker": "Eden",
+      "start": 71.66,
+      "end": 97.88
+    },
+    {
+      "speaker": "Brybry",
+      "start": 97.92,
+      "end": 128.5
+    },
+    {
+      "speaker": "Nathan",
+      "start": 128.54,
+      "end": 167.82
+    },
+    {
+      "speaker": "Eden",
+      "start": 168.16,
+      "end": 179.68
+    },
+    {
+      "speaker": "Nathan",
+      "start": 180.46,
+      "end": 255.7
+    },
+    {
+      "speaker": "Eden",
+      "start": 219.4,
+      "end": 220.3
+    },
+    {
+      "speaker": "Eden",
+      "start": 255.84,
+      "end": 267.3
+    },
+    {
+      "speaker": "Nathan",
+      "start": 267.72,
+      "end": 283.62
+    },
+    {
+      "speaker": "Eden",
+      "start": 283.3,
+      "end": 284.66
+    },
+    {
+      "speaker": "Nathan",
+      "start": 284.68,
+      "end": 303.56
+    },
+    {
+      "speaker": "Eden",
+      "start": 303.62,
+      "end": 319.92
+    },
+    {
+      "speaker": "Brybry",
+      "start": 320.0,
+      "end": 440.74
+    },
+    {
+      "speaker": "Eden",
+      "start": 441.72,
+      "end": 446.32
+    },
+    {
+      "speaker": "Elia",
+      "start": 446.4,
+      "end": 457.58
+    },
+    {
+      "speaker": "Eden",
+      "start": 458.66,
+      "end": 459.16
+    },
+    {
+      "speaker": "Elia",
+      "start": 459.18,
+      "end": 460.1
+    },
+    {
+      "speaker": "Eden",
+      "start": 460.16,
+      "end": 468.38
+    },
+    {
+      "speaker": "Nathan",
+      "start": 468.52,
+      "end": 513.84
+    },
+    {
+      "speaker": "Eden",
+      "start": 514.44,
+      "end": 516.64
+    },
+    {
+      "speaker": "Nathan",
+      "start": 516.92,
+      "end": 548.08
+    },
+    {
+      "speaker": "Eden",
+      "start": 521.58,
+      "end": 522.34
+    },
+    {
+      "speaker": "Eden",
+      "start": 548.52,
+      "end": 552.56
+    },
+    {
+      "speaker": "Nathan",
+      "start": 552.68,
+      "end": 560.38
+    },
+    {
+      "speaker": "Eden",
+      "start": 559.86,
+      "end": 563.54
+    },
+    {
+      "speaker": "Nathan",
+      "start": 562.48,
+      "end": 591.44
+    },
+    {
+      "speaker": "Eden",
+      "start": 590.52,
+      "end": 596.86
+    },
+    {
+      "speaker": "Brybry",
+      "start": 597.06,
+      "end": 672.92
+    },
+    {
+      "speaker": "Eden",
+      "start": 654.4,
+      "end": 655.16
+    },
+    {
+      "speaker": "Eden",
+      "start": 659.46,
+      "end": 660.76
+    },
+    {
+      "speaker": "Eden",
+      "start": 673.16,
+      "end": 676.78
+    },
+    {
+      "speaker": "Nathan",
+      "start": 677.08,
+      "end": 736.52
+    },
+    {
+      "speaker": "Eden",
+      "start": 679.26,
+      "end": 680.22
+    },
+    {
+      "speaker": "Eden",
+      "start": 737.5,
+      "end": 749.32
+    },
+    {
+      "speaker": "Nathan",
+      "start": 749.4,
+      "end": 757.32
+    },
+    {
+      "speaker": "Nathan",
+      "start": 759.22,
+      "end": 766.9
+    },
+    {
+      "speaker": "Eden",
+      "start": 762.26,
+      "end": 763.36
+    },
+    {
+      "speaker": "Eden",
+      "start": 766.92,
+      "end": 776.06
+    },
+    {
+      "speaker": "Nathan",
+      "start": 776.14,
+      "end": 817.22
+    },
+    {
+      "speaker": "Eden",
+      "start": 817.58,
+      "end": 822.02
+    },
+    {
+      "speaker": "Nathan",
+      "start": 822.46,
+      "end": 849.92
+    },
+    {
+      "speaker": "Eden",
+      "start": 847.82,
+      "end": 848.62
+    },
+    {
+      "speaker": "Eden",
+      "start": 850.12,
+      "end": 855.68
+    },
+    {
+      "speaker": "Nathan",
+      "start": 855.94,
+      "end": 861.1
+    },
+    {
+      "speaker": "Eden",
+      "start": 857.76,
+      "end": 858.86
+    },
+    {
+      "speaker": "Eden",
+      "start": 861.46,
+      "end": 867.24
+    },
+    {
+      "speaker": "Nathan",
+      "start": 867.38,
+      "end": 881.6
+    },
+    {
+      "speaker": "Eden",
+      "start": 881.98,
+      "end": 892.84
+    },
+    {
+      "speaker": "Brybry",
+      "start": 892.86,
+      "end": 947.0
+    },
+    {
+      "speaker": "Eden",
+      "start": 947.76,
+      "end": 953.34
+    },
+    {
+      "speaker": "Brybry",
+      "start": 953.34,
+      "end": 981.76
+    },
+    {
+      "speaker": "Eden",
+      "start": 970.12,
+      "end": 970.8
+    },
+    {
+      "speaker": "Eden",
+      "start": 982.08,
+      "end": 1002.54
+    },
+    {
+      "speaker": "Brybry",
+      "start": 988.18,
+      "end": 988.88
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1002.8,
+      "end": 1039.64
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1040.04,
+      "end": 1058.6
+    },
+    {
+      "speaker": "Eden",
+      "start": 1058.6,
+      "end": 1059.52
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1059.52,
+      "end": 1109.62
+    },
+    {
+      "speaker": "Eden",
+      "start": 1109.8,
+      "end": 1112.58
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1113.86,
+      "end": 1129.52
+    },
+    {
+      "speaker": "Eden",
+      "start": 1129.58,
+      "end": 1141.34
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1141.36,
+      "end": 1163.3
+    },
+    {
+      "speaker": "Eden",
+      "start": 1163.82,
+      "end": 1171.68
+    },
+    {
+      "speaker": "Elia",
+      "start": 1171.72,
+      "end": 1195.02
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1182.98,
+      "end": 1184.34
+    },
+    {
+      "speaker": "Eden",
+      "start": 1188.76,
+      "end": 1189.68
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1195.04,
+      "end": 1197.06
+    },
+    {
+      "speaker": "Elia",
+      "start": 1196.3,
+      "end": 1201.18
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1201.2,
+      "end": 1237.26
+    },
+    {
+      "speaker": "Eden",
+      "start": 1237.3,
+      "end": 1238.5
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1238.52,
+      "end": 1246.5
+    },
+    {
+      "speaker": "Elia",
+      "start": 1246.52,
+      "end": 1248.54
+    },
+    {
+      "speaker": "Eden",
+      "start": 1248.62,
+      "end": 1257.38
+    },
+    {
+      "speaker": "Eden",
+      "start": 1258.42,
+      "end": 1260.46
+    },
+    {
+      "speaker": "Elia",
+      "start": 1260.8,
+      "end": 1302.06
+    },
+    {
+      "speaker": "Eden",
+      "start": 1267.88,
+      "end": 1269.04
+    },
+    {
+      "speaker": "Eden",
+      "start": 1302.38,
+      "end": 1364.4
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1364.4,
+      "end": 1383.84
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1384.66,
+      "end": 1427.48
+    },
+    {
+      "speaker": "Eden",
+      "start": 1427.66,
+      "end": 1429.2
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1428.52,
+      "end": 1471.7
+    },
+    {
+      "speaker": "Eden",
+      "start": 1472.42,
+      "end": 1473.12
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1473.14,
+      "end": 1474.26
+    },
+    {
+      "speaker": "Eden",
+      "start": 1474.26,
+      "end": 1527.02
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1526.44,
+      "end": 1628.28
+    },
+    {
+      "speaker": "Eden",
+      "start": 1630.3,
+      "end": 1641.92
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1642.48,
+      "end": 1712.56
+    },
+    {
+      "speaker": "Eden",
+      "start": 1711.82,
+      "end": 1746.98
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1717.56,
+      "end": 1718.14
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1747.66,
+      "end": 1794.46
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1794.5,
+      "end": 1840.4
+    },
+    {
+      "speaker": "Eden",
+      "start": 1840.88,
+      "end": 1854.02
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1854.96,
+      "end": 1856.72
+    },
+    {
+      "speaker": "Eden",
+      "start": 1856.92,
+      "end": 1858.54
+    },
+    {
+      "speaker": "Elia",
+      "start": 1860.18,
+      "end": 1860.84
+    },
+    {
+      "speaker": "Eden",
+      "start": 1860.86,
+      "end": 1864.44
+    },
+    {
+      "speaker": "Elia",
+      "start": 1861.76,
+      "end": 1863.34
+    },
+    {
+      "speaker": "Elia",
+      "start": 1864.46,
+      "end": 1865.0
+    },
+    {
+      "speaker": "Nathan",
+      "start": 1865.34,
+      "end": 1872.68
+    },
+    {
+      "speaker": "Brybry",
+      "start": 1872.84,
+      "end": 2012.94
+    },
+    {
+      "speaker": "Eden",
+      "start": 1886.98,
+      "end": 1888.18
+    },
+    {
+      "speaker": "Eden",
+      "start": 2013.26,
+      "end": 2014.28
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2013.98,
+      "end": 2015.64
+    },
+    {
+      "speaker": "Nathan",
+      "start": 2015.96,
+      "end": 2055.26
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2055.18,
+      "end": 2090.1
+    },
+    {
+      "speaker": "Elia",
+      "start": 2072.36,
+      "end": 2073.4
+    },
+    {
+      "speaker": "Eden",
+      "start": 2089.7,
+      "end": 2093.72
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2093.54,
+      "end": 2118.22
+    },
+    {
+      "speaker": "Elia",
+      "start": 2116.9,
+      "end": 2119.96
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2119.16,
+      "end": 2130.26
+    },
+    {
+      "speaker": "Eden",
+      "start": 2130.86,
+      "end": 2148.8
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2148.8,
+      "end": 2150.26
+    },
+    {
+      "speaker": "Nathan",
+      "start": 2150.26,
+      "end": 2152.88
+    },
+    {
+      "speaker": "Eden",
+      "start": 2150.34,
+      "end": 2151.4
+    },
+    {
+      "speaker": "Elia",
+      "start": 2150.52,
+      "end": 2151.96
+    },
+    {
+      "speaker": "Eden",
+      "start": 2153.92,
+      "end": 2156.18
+    },
+    {
+      "speaker": "Nathan",
+      "start": 2156.24,
+      "end": 2156.74
+    },
+    {
+      "speaker": "Brybry",
+      "start": 2156.96,
+      "end": 2157.52
+    }
+  ]
+}
