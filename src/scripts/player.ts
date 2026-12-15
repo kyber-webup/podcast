@@ -160,25 +160,35 @@ function initPlayer(): void {
   /**
    * Allume les personnes qui parlent à cet instant. Hors lecture, ou sans
    * diarisation, l'écran revient à la présentation d'ensemble : tous les
-   * animateurs de l'épisode.
+   * intervenants de l'épisode allumés.
    */
   const renderSpeakingHosts = (): void => {
     if (!currentEpisode) {
       return;
     }
     if (speakerTimeline.length === 0 || audio.paused) {
-      renderHosts(currentEpisode.hosts);
+      renderHosts(currentEpisode.roster);
       return;
     }
     const speaking = getSpeakersAt(speakerTimeline, audio.currentTime, SPEAKER_LEAD_SECONDS);
     renderHosts(speaking.length > 0 ? speaking : []);
   };
 
+  /**
+   * N'affiche que les pastilles des personnes présentes dans l'épisode. Les
+   * autres sont retirées de la grille et de l'arbre d'accessibilité : la liste
+   * énonce donc exactement les intervenants de l'épisode en cours.
+   */
+  const renderRoster = (roster: string[]): void => {
+    hostList.querySelectorAll<HTMLElement>("[data-host]").forEach((chip) => {
+      chip.hidden = !roster.includes(chip.dataset.host ?? "");
+    });
+  };
+
+  /** Allume les pastilles données, éteint les autres (sans les masquer). */
   const renderHosts = (hosts: string[]): void => {
     hostList.querySelectorAll<HTMLElement>("[data-host]").forEach((chip) => {
-      const isHost = hosts.includes(chip.dataset.host ?? "");
-      chip.dataset.active = String(isHost);
-      chip.toggleAttribute("aria-hidden", !isHost);
+      chip.dataset.active = String(hosts.includes(chip.dataset.host ?? ""));
     });
   };
 
@@ -266,7 +276,8 @@ function initPlayer(): void {
     currentEpisode = episode;
 
     episodeTitle.textContent = episode.title;
-    renderHosts(episode.hosts);
+    renderRoster(episode.roster);
+    renderHosts(episode.roster);
     void loadSpeakerTimeline(episode);
     document.title = `${episode.title} — ${PODCAST_NAME}`;
 

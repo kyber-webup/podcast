@@ -1,13 +1,16 @@
 ---
 import { formatTime, toGhostTime } from "../lib/time";
+import { toDisplayName } from "../lib/team";
 
 interface Props {
   title: string;
-  hosts: string[];
+  /** Les personnes présentes dans l'épisode : les seules pastilles affichées. */
+  present: string[];
+  /** Tous les noms connus : une pastille est écrite pour chacun, puis masquée. */
   roster: string[];
 }
 
-const { title, hosts, roster } = Astro.props;
+const { title, present, roster } = Astro.props;
 
 const startTime = formatTime(0, { pad: true });
 
@@ -31,19 +34,24 @@ découpage est alors un simple rectangle, comme avant. */}
     pas celle de la fenêtre : de 2 colonnes sur les plus petits appareils à 6 en
     pleine largeur. Les seuils gardent de la place pour un minuteur à 7 caractères
     (« 1:00:00 »), le cas le plus large. */}
+      {/* Une pastille est écrite pour chaque nom connu du site, mais seules
+    celles de l'épisode en cours sont affichées : `hidden` les retire de la
+    grille comme de l'arbre d'accessibilité, et le contrôleur le met à jour à
+    chaque changement d'épisode. `data-host` garde le nom réel — c'est la clé des
+    comparaisons — tandis que la pastille peut afficher un surnom. */}
       <ul
         id="host-list"
-        aria-label="Animateurs de l'épisode"
+        aria-label="Intervenants de l'épisode"
         class="grid grid-cols-2 gap-1 @min-[20rem]:grid-cols-3 @min-[23rem]:grid-cols-4 @min-[26.5rem]:grid-cols-5 @min-[30rem]:grid-cols-6"
       >
         {roster.map((host) => (
           <li
             data-host={host}
-            data-active={hosts.includes(host) ? "true" : "false"}
-            aria-hidden={hosts.includes(host) ? undefined : "true"}
+            data-active={present.includes(host) ? "true" : "false"}
+            hidden={!present.includes(host)}
             class="min-w-12 bg-screen-ink/25 px-1 text-center text-2xs font-bold text-gray-900 uppercase transition-colors duration-500 ease-in-out data-[active=true]:bg-screen-ink"
           >
-            {host}
+            {toDisplayName(host)}
           </li>
         ))}
       </ul>

@@ -12,7 +12,7 @@ interface Props {
 }
 
 const { episode, roster } = Astro.props;
-const { title, hosts, duration, chapters, audioSrc } = episode;
+const { title, roster: present, duration, chapters, audioSrc } = episode;
 
 // État initial avant JS : aucune lecture n'a eu lieu (F-20), le contrôleur applique
 // la position sauvegardée dès son démarrage (voir src/scripts/player.ts).
@@ -27,7 +27,7 @@ const startTime = formatTime(0, { pad: true });
 <section aria-label="Lecteur">
   <audio id="player-audio" preload="metadata" src={audioSrc}></audio>
 
-  <PlayerScreen title={title} hosts={hosts} roster={roster} />
+  <PlayerScreen title={title} present={present} roster={roster} />
 
   <p
     id="playback-error"
@@ -96,11 +96,12 @@ const startTime = formatTime(0, { pad: true });
       <SkipIcon direction="backward" />
     </TransportButton>
 
+    {/* Thème clair : le bouton n'est enfoncé que pendant la lecture, il revient
+    à l'aspect neutre en pause. Thème sombre : le halo reste tant qu'un épisode
+    est en cours, fixe en lecture et respirant en pause. */}
     <TransportButton
       id="play-pause-button"
-      data-state="idle" /* Thème clair : le bouton n'est enfoncé que pendant la lecture, il revient
-      à l'aspect neutre en pause. Thème sombre : le halo reste tant qu'un épisode
-      est en cours, fixe en lecture et respirant en pause. */
+      data-state="idle"
       class="data-[state=playing]:bg-active-bg data-[state=playing]:text-control-ink-strong data-[state=playing]:inset-shadow-pressed dark:border-2 dark:border-transparent dark:not-data-[state=idle]:border-active dark:not-data-[state=idle]:bg-active-bg dark:not-data-[state=idle]:text-control-ink-strong dark:data-[state=playing]:inset-shadow-glow dark:data-[state=paused]:animate-glow-pulse"
     >
       <span id="play-icon" class="flex">

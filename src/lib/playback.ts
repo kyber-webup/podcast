@@ -10,6 +10,8 @@ export type PlayerEpisode = {
   id: string;
   title: string;
   hosts: string[];
+  /** Les personnes présentes dans l'épisode : animateurs et éventuels invités. */
+  roster: string[];
   date: string;
   duration: number;
   audioSrc: string;
