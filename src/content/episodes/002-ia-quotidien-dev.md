@@ -1,6 +1,6 @@
 ---
 title: "L'IA dans le quotidien des développeurs"
-date: 2026-09-12
+date: 2026-09-14
 duration: "36:03"
 file: "002-ia-quotidien-dev.mp3"
 description: "Les critères qui comptent vraiment avant de choisir un framework."
