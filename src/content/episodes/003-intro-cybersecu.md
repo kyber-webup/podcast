@@ -8,7 +8,7 @@ hosts: ["Eden", "Baptiste", "Axel"]
 chapters:
   - { start: "00:00", title: "Introduction" }
   - { start: "02:06", title: "C'est quoi la cybersécurité ?" }
-  - { start: "03:39", title: "Cybersécurité et cloud" }
+  - { start: "02:39", title: "Cybersécurité et cloud" }
   - { start: "03:35", title: "La cybersécurité dans l'entreprise" }
   - { start: "05:18", title: "Cyberattaque sur les frigos de supermarché" }
   - { start: "07:09", title: "La sécurité des systèmes à l'ère de l'IA" }
