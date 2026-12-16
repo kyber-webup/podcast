@@ -45,7 +45,11 @@ const startTime = formatTime(0, { pad: true });
     </button>
   </p>
 
-  <p id="chapter-title" hidden={!currentChapter} class="mt-10.5 truncate text-xs text-muted">
+  <p
+    id="chapter-title"
+    hidden={!currentChapter}
+    class="mt-10.5 truncate text-xs text-muted transition-[margin] duration-300 transcript:mt-9.5 transcript:short:mt-5 motion-reduce:transition-none"
+  >
     {currentChapter ? formatChapterLabel(currentChapterIndex, currentChapter.title) : ""}
   </p>
 
@@ -82,7 +86,7 @@ const startTime = formatTime(0, { pad: true });
     aria-valuetext={`${toSpokenTime(0)} sur ${toSpokenTime(duration)}`}
   />
 
-  <div class="mt-8.5 flex h-12 rounded-sm border border-control-edge bg-control">
+  <div class="mt-8.5 flex h-12 rounded-sm border border-control-edge bg-control transcript:short:mt-5">
     <TransportButton
       id="previous-chapter-button"
       disabled={!hasPrevChapter}

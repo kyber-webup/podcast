@@ -1,0 +1,60 @@
+---
+// Transcription de l'épisode en cours (maquette « Light Theme 2 / transcript »).
+// Elle prend la place de la liste des épisodes et occupe toute la hauteur
+// restante de l'écran : c'est le texte qui défile, jamais la page — pas de
+// double défilement. Le contenu est construit par le contrôleur
+// (src/scripts/transcript.ts) à partir des gabarits ci-dessous.
+---
+
+<section
+  id="transcript"
+  aria-labelledby="transcript-heading"
+  class="mt-9.5 hidden min-h-0 transcript:short:mt-5 flex-1 flex-col transcript:flex transcript:starting:opacity-0 transcript:transition-opacity transcript:duration-300 motion-reduce:transition-none"
+>
+  {/* Même bandeau que le titre de la liste des épisodes. */}
+  <h2
+    id="transcript-heading"
+    class="flex h-7.5 shrink-0 items-center justify-center bg-heading text-sm font-bold text-heading-ink uppercase dark:mb-3 dark:block dark:h-auto dark:text-left"
+  >
+    Transcription
+  </h2>
+
+  {/* Zone qui défile : focalisable pour qu'on puisse la parcourir au clavier.
+  Pendant une lecture libre (défilement manuel), tout le texte passe à la
+  couleur contrastée : le texte estompé en hérite, il suffit de changer celle
+  du panneau. Pas de transition ici : ce sont les phrases et les noms qui
+  l'animent, une transition sur la couleur héritée les ferait traîner.
+  Le minimum de hauteur (cinq lignes) ne joue que sur les très petits écrans,
+  en paysage : la page reprend alors la main sur le défilement plutôt que
+  d'écraser le texte. */}
+  <div
+    id="transcript-body"
+    tabindex="0"
+    aria-labelledby="transcript-heading"
+    class="relative flex min-h-24 flex-1 flex-col gap-5 overflow-y-auto overscroll-contain rounded-xs border border-surface-edge bg-surface py-3 text-xs text-transcript-dim data-[reading=true]:text-transcript-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-active dark:inset-shadow-sm"
+  >
+    <p id="transcript-status" class="px-3">
+      Chargement de la transcription…
+    </p>
+  </div>
+</section>
+
+{/* Un tour de parole : le nom de la personne, puis ses paragraphes. Le nom
+s'assombrit avec le tour en cours. Balisage recommandé par HTML pour un
+dialogue : des paragraphes, le nom en tête, sans titre ni liste. */}
+<template id="transcript-turn-template">
+  <div data-turn class="group/turn flex flex-col gap-4.75 px-3">
+    <p
+      data-speaker
+      class="-mb-4.25 font-bold transition-colors duration-300 group-data-[current=true]/turn:text-transcript-current"
+    ></p>
+  </div>
+</template>
+
+<template id="transcript-paragraph-template">
+  <p data-paragraph class="leading-4.75"></p>
+</template>
+
+<template id="transcript-sentence-template">
+  <span data-sentence class="transition-colors duration-300 data-[current=true]:text-transcript-current"></span>
+</template>

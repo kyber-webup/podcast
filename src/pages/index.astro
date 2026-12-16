@@ -4,6 +4,8 @@ import "../styles/global.css";
 import Player from "../components/Player.astro";
 import EpisodeList from "../components/EpisodeList.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
+import Transcript from "../components/Transcript.astro";
+import TranscriptToggle from "../components/TranscriptToggle.astro";
 import { buildEpisodeRoster, buildRoster } from "../lib/team";
 import { listSpeakers } from "../lib/speakers";
 import type { PlayerEpisode } from "../lib/playback";
@@ -14,6 +16,9 @@ const current = episodes[0];
 // Diarisation éventuelle, un fichier par épisode (voir src/content/speakers).
 const speakerFiles = await getCollection("speakers");
 const speakersByEpisode = new Map(speakerFiles.map((entry) => [entry.id, entry.data.segments]));
+
+// Transcription éventuelle, un fichier par épisode (voir src/content/transcripts).
+const transcriptIds = new Set((await getCollection("transcripts")).map((entry) => entry.id));
 
 // Qui figure sur l'écran, épisode par épisode : les animateurs de la fiche, plus
 // les personnes connues seulement de la diarisation (voir src/lib/team.ts).
@@ -44,6 +49,7 @@ const playerEpisodes: PlayerEpisode[] = episodes.map((episode) => ({
   audioSrc: `${audioBase}/${episode.data.file}`,
   chapters: episode.data.chapters,
   ...(speakersByEpisode.has(episode.id) ? { speakerTimelineSrc: `/speakers/${episode.id}.json` } : {}),
+  ...(transcriptIds.has(episode.id) ? { transcriptSrc: `/transcripts/${episode.id}.json` } : {}),
 }));
 ---
 
@@ -58,21 +64,26 @@ const playerEpisodes: PlayerEpisode[] = episodes.map((episode) => ({
     <meta name="generator" content={Astro.generator} />
     <title>{current.data.title} — DevNote</title>
   </head>
-  <body class="min-h-screen bg-page font-mono text-ink">
+  <body class="min-h-screen bg-page font-mono text-ink transcript:flex transcript:h-dvh transcript:min-h-0 transcript:flex-col">
+    {/* Vue transcription : la page tient exactement dans l'écran, seul le texte
+    de la transcription défile (voir src/scripts/transcript.ts). Si l'écran est
+    vraiment trop bas pour le lecteur et quelques lignes de texte, <main>
+    reprend le défilement. */}
     <a
       href="#episode-list"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-active focus:px-4 focus:py-2 focus:text-page"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-active focus:px-4 focus:py-2 focus:text-page transcript:hidden"
     >
       Aller à la liste des épisodes
     </a>
 
-    <header class="relative flex h-10 items-center justify-center border-b border-header-edge bg-header">
+    <header class="relative flex h-10 shrink-0 items-center justify-center border-b border-header-edge bg-header">
+      <TranscriptToggle />
       <h1 class="font-title text-base text-header-ink">DevNote player</h1>
       <ThemeToggle />
     </header>
 
-    <main>
-      <div class="mx-auto w-full max-w-xl px-5 pt-10.5 pb-8">
+    <main class="transcript:flex transcript:min-h-0 transcript:flex-1 transcript:overflow-y-auto">
+      <div class="mx-auto w-full max-w-xl px-5 pt-10.5 pb-8 transcript:flex transcript:flex-col transcript:short:pt-5 transcript:short:pb-5">
         {/* NF-41 : sans JavaScript, la liste des épisodes reste lisible, mais le lecteur ne fonctionne pas. */}
         <noscript>
           <p class="mb-6 rounded-xs border border-screen-edge bg-screen-ink/15 px-3 py-2 text-xs text-ink">
@@ -83,6 +94,8 @@ const playerEpisodes: PlayerEpisode[] = episodes.map((episode) => ({
         <Player episode={playerEpisodes[0]} roster={roster} />
 
         <EpisodeList episodes={episodes} currentId={current.id} />
+
+        <Transcript />
       </div>
     </main>
 

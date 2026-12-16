@@ -3,6 +3,7 @@ import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { parseTimecode } from "./lib/time";
 import { validateChapters } from "./lib/chapters";
+import { validateTranscript } from "./lib/transcript";
 
 const timecodeSchema = z.union([z.number(), z.string()]).transform((value, ctx) => {
   try {
@@ -68,4 +69,37 @@ const speakers = defineCollection({
   }),
 });
 
-export const collections = { episodes, speakers };
+/**
+ * Transcription (hors spec, ajoutée en décembre 2026). Un fichier JSON par
+ * épisode, nommé comme sa fiche, produit hors du projet à partir du texte
+ * corrigé et des horodatages mot à mot (voir README). Facultatif : sans
+ * fichier, le bouton de transcription n'apparaît pas.
+ */
+const transcriptSentenceSchema = z.object({
+  start: z.number().nonnegative(),
+  end: z.number().nonnegative(),
+  text: z.string().min(1),
+});
+
+const transcripts = defineCollection({
+  loader: glob({ pattern: "**/*.json", base: "./src/content/transcripts" }),
+  schema: z
+    .object({
+      turns: z
+        .array(
+          z.object({
+            speaker: z.string().min(1),
+            paragraphs: z.array(z.array(transcriptSentenceSchema).min(1)).min(1),
+          }),
+        )
+        .min(1),
+    })
+    .superRefine((data, ctx) => {
+      const error = validateTranscript(data);
+      if (error) {
+        ctx.addIssue({ code: "custom", message: error, path: ["turns"] });
+      }
+    }),
+});
+
+export const collections = { episodes, speakers, transcripts };

@@ -106,6 +106,16 @@
   --color-heading: light-dark(#000000, transparent);
   --color-heading-ink: light-dark(#ffffff, oklch(71.2% 0.19 41.116));
 
+  /* Transcription : la phrase en cours de lecture ressort, le reste du texte
+     est estompé (maquette « Light Theme 2 / transcript »).
+     ENTORSE ASSUMÉE À WCAG AA (décision de Simon, décembre 2026) : le gris clair
+     #8a8a8a ne donne que 3,45:1 sur le blanc du panneau, sous le seuil de 4,5:1,
+     pour mieux détacher la phrase en cours (6,1:1 entre le noir et le gris).
+     Tout le texte repasse au noir dès que l'on fait défiler la transcription
+     soi-même. En thème sombre, gray-400 reste conforme (environ 6:1). */
+  --color-transcript-current: light-dark(#000000, #ffffff);
+  --color-transcript-dim: light-dark(#8a8a8a, oklch(70.7% 0.022 261.325));
+
   --shadow-glow: 0 0 6px 0 var(--color-active);
   --inset-shadow-glow: inset 0 0 5px 0 var(--color-active);
   --drop-shadow-glow: 0 0 3px currentColor;
@@ -149,6 +159,20 @@
     @slot;
   }
 }
+
+/*
+ * Vue « transcription » : le contrôleur pose data-view="transcript" sur <html>
+ * (voir src/scripts/transcript.ts). Sans JavaScript, la vue reste la liste des
+ * épisodes.
+ */
+@custom-variant transcript (&:where(:root[data-view="transcript"] *));
+
+/*
+ * Écran bas (petit téléphone, barre du navigateur déployée) : en vue
+ * transcription, les espacements verticaux se resserrent pour laisser de la
+ * place au texte sans faire défiler la page. À combiner avec `transcript:`.
+ */
+@custom-variant short (@media (max-height: 699px));
 
 /* Pseudo-éléments du curseur de position, à cibler séparément par moteur. */
 @custom-variant range-track {

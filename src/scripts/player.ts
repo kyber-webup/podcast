@@ -18,6 +18,7 @@ import {
 import { getPlayerElements } from "./player-elements";
 import { readEpisodes, readStoredState, writeStoredState } from "./player-data";
 import { createVisualizer } from "./visualizer";
+import { createTranscriptView } from "./transcript";
 
 const SKIP_SECONDS = 15;
 const SAVE_THROTTLE_MS = 5000;
@@ -56,6 +57,7 @@ function initPlayer(): void {
   }
 
   const visualizer = createVisualizer(audio, waveformBars);
+  const transcriptView = createTranscriptView(audio);
 
   let storedState = readStoredState();
   let currentEpisode: PlayerEpisode | undefined;
@@ -279,6 +281,7 @@ function initPlayer(): void {
     renderRoster(episode.roster);
     renderHosts(episode.roster);
     void loadSpeakerTimeline(episode);
+    transcriptView.setEpisode(episode);
     document.title = `${episode.title} — ${PODCAST_NAME}`;
 
     const stored = storedState.episodes[episode.id];

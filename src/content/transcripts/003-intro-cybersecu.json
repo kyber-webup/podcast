@@ -1,0 +1,1739 @@
+{
+  "turns": [
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 7.61,
+            "end": 14.13,
+            "text": "Salut et bienvenue dans DevNote, le podcast d'Optimus Group et de l'agence Webup et d'Aegis Défense."
+          },
+          {
+            "start": 14.43,
+            "end": 22.59,
+            "text": "Aujourd'hui, pour ce nouvel épisode, nous allons nous intéresser à un sujet devenu incontournable pour toutes les entreprises, la cybersécurité."
+          }
+        ],
+        [
+          {
+            "start": 22.79,
+            "end": 37.37,
+            "text": "À l'heure où les cyberattaques se multiplient, où les données sont devenues une ressource stratégique et où l'intelligence artificielle transforme aussi bien les méthodes de défense que celles des attaquants, une question se pose, sommes-nous réellement préparés à faire face à ces nouvelles menaces ?"
+          }
+        ],
+        [
+          {
+            "start": 37.45,
+            "end": 46.03,
+            "text": "Pour en parler, nous accueillons Axel et Baptiste d'Aegis Défense qui vont nous apporter le regard complémentaire sur deux dimensions essentielles de la cybersécurité."
+          },
+          {
+            "start": 46.31,
+            "end": 51.29,
+            "text": "La protection des systèmes d'information en entreprise et la sécurisation des infrastructures cloud."
+          },
+          {
+            "start": 51.67,
+            "end": 62.79,
+            "text": "Ensemble, nous allons décrypter les nouvelles formes de cyberattaques, comprendre comment l'intelligence artificielle fait évoluer les menaces, mais aussi aborder un enjeu souvent sous-estimé, le facteur humain."
+          },
+          {
+            "start": 62.79,
+            "end": 67.49,
+            "text": "Et ouais, le fameux mot de passe qui est écrit sur un post-it, ça on va aussi en parler."
+          }
+        ],
+        [
+          {
+            "start": 67.71,
+            "end": 77.27,
+            "text": "On va voir également par où commencer pour mieux protéger son organisation, pourquoi réaliser un audit de sécurité et quelles premières mesures peuvent être mises en place pour limiter les risques."
+          },
+          {
+            "start": 77.29,
+            "end": 80.63,
+            "text": "Alors installez-vous, prenez le p'tit thé, le p'tit café et c'est parti !"
+          }
+        ],
+        [
+          {
+            "start": 81.68,
+            "end": 83.06,
+            "text": "Alors déjà les gars, comment est-ce que vous allez ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 83.33,
+            "end": 84.51,
+            "text": "Ça va et toi ?"
+          },
+          {
+            "start": 84.68,
+            "end": 85.94,
+            "text": "Merci pour l'invitation."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 85.94,
+            "end": 90.59,
+            "text": "Avec grand plaisir, c'est toujours un plaisir de recevoir les membres de l'équipe."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 91.85,
+            "end": 93.25,
+            "text": "Pareil de mon côté, super bien."
+          },
+          {
+            "start": 93.43,
+            "end": 95.17,
+            "text": "Très enthousiaste à faire ce premier podcast."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 95.93,
+            "end": 99.47,
+            "text": "Tant mieux, tant mieux, parce que t'avais un petit peu peur, un petit peu d'appréhension au début."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 100.21,
+            "end": 104.16,
+            "text": "Oui, oui, je ne suis pas un grand parleur, donc on va voir."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 105.72,
+            "end": 112.32,
+            "text": "Bon, après on connaît le personnage, donc je ne vais pas non plus te sortir les vers du nez, il n'y a pas de souci."
+          },
+          {
+            "start": 113.04,
+            "end": 116.1,
+            "text": "Donc là, justement, on est là pour parler cybersécu."
+          },
+          {
+            "start": 117.42,
+            "end": 125.14,
+            "text": "Alors déjà, je pense qu'un petit mot d'introduction sur le sujet serait intéressant de votre part, à savoir quand on parle de cybersécurité, de quoi est-ce qu'on parle exactement ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 126.94,
+            "end": 131.52,
+            "text": "Déjà, c'est intéressant parce que la cybersécurité, c'est très vague."
+          },
+          {
+            "start": 133.72,
+            "end": 137.98,
+            "text": "La cybersécurité, ça va d'un accès physique à un accès théorique comme une application."
+          },
+          {
+            "start": 139.36,
+            "end": 140.82,
+            "text": "Effectivement, c'est intéressant d'en parler."
+          },
+          {
+            "start": 140.94,
+            "end": 145.24,
+            "text": "Après, je pense que c'est intéressant parce que du coup, Baptiste, lui, il est plus orienté côté cloud."
+          },
+          {
+            "start": 145.96,
+            "end": 151.06,
+            "text": "Et nous, c'est plus justement côté entreprise, donc ça va être plus sur le système d'information vraiment."
+          },
+          {
+            "start": 152.84,
+            "end": 156.16,
+            "text": "Donc, je pense que ça sera intéressant justement de voir les deux aspects."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 156.51,
+            "end": 157.89,
+            "text": "Ok, d'accord."
+          },
+          {
+            "start": 159.64,
+            "end": 162.88,
+            "text": "Baptiste, est-ce que tu peux nous parler justement de la cybersécurité côté cloud ?"
+          },
+          {
+            "start": 163.6,
+            "end": 165.18,
+            "text": "Juste un petit mot d'introduction, justement."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 165.6,
+            "end": 169.72,
+            "text": "En fait, le point névralgique du cloud, c'est que c'est public."
+          },
+          {
+            "start": 170.67,
+            "end": 177.99,
+            "text": "Donc, tout le monde y a accès et donc c'est vraiment un point d'entrée qui pourrait être très intéressant pour les attaquants."
+          },
+          {
+            "start": 178.35,
+            "end": 183.4,
+            "text": "Alors que même s'il faut sécuriser un parc informatique, il y a quand même déjà une enceinte."
+          },
+          {
+            "start": 183.48,
+            "end": 185.26,
+            "text": "C'est privé, c'est pas ouvert."
+          },
+          {
+            "start": 186.13,
+            "end": 188.85,
+            "text": "Normalement, c'est pas ouvert sur Internet."
+          },
+          {
+            "start": 189.27,
+            "end": 193.33,
+            "text": "Donc la zone d'attaque est quand même plus faible."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 194.98,
+            "end": 195.74,
+            "text": "Ok, d'accord."
+          },
+          {
+            "start": 195.84,
+            "end": 200.26,
+            "text": "Donc, c'est vraiment, on va dire, serveur cloud, tout public."
+          },
+          {
+            "start": 201.11,
+            "end": 204.23,
+            "text": "Et là, donc, une zone d'attaque, une fenêtre d'attaque beaucoup plus large, en fait."
+          },
+          {
+            "start": 204.84,
+            "end": 205.44,
+            "text": "Ok, d'accord."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 205.44,
+            "end": 205.44,
+            "text": "Tout à fait."
+          },
+          {
+            "start": 205.44,
+            "end": 208.54,
+            "text": "Le but du cloud, c'est que ce soit disponible sur Internet."
+          },
+          {
+            "start": 208.76,
+            "end": 210.1,
+            "text": "Donc tout le monde y a accès."
+          },
+          {
+            "start": 210.32,
+            "end": 213.18,
+            "text": "Donc c'est une portée d'entrée très importante."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 214.25,
+            "end": 215.03,
+            "text": "Ok, très bien."
+          },
+          {
+            "start": 215.11,
+            "end": 220.27,
+            "text": "Et toi, la spécificité, Axel, de ton activité ou ton champ d'intervention ?"
+          },
+          {
+            "start": 220.43,
+            "end": 221.75,
+            "text": "Tu parlais des systèmes d'information."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 222.37,
+            "end": 227.95,
+            "text": "Eh bien, justement, ça va être plus orienté sur les entreprises qui disposent déjà d'une équipe informatique."
+          },
+          {
+            "start": 228.41,
+            "end": 233.71,
+            "text": "Avec justement l'intention de garder en interne certains services."
+          },
+          {
+            "start": 234.25,
+            "end": 239.77,
+            "text": "Le cloud, c'est très intéressant parce que ça permet d'avoir des serveurs à moindre coût, de ne pas s'occuper de la maintenance, etc."
+          },
+          {
+            "start": 240.86,
+            "end": 247.79,
+            "text": "Mais d'un point de vue sécurité, c'est pas ce qui est entre guillemets plus optimal, on va dire."
+          },
+          {
+            "start": 247.89,
+            "end": 253.41,
+            "text": "Si on veut vraiment avoir des bases de sécurité avancées, c'est mieux d'avoir vraiment son infrastructure et de la sécuriser."
+          }
+        ],
+        [
+          {
+            "start": 253.8,
+            "end": 258.28,
+            "text": "Sur ce point de vue-là, c'est vrai que l'avantage du cloud, c'est que c'est très simple à mettre en place."
+          },
+          {
+            "start": 258.44,
+            "end": 260.12,
+            "text": "On peut avoir un serveur en quelques minutes."
+          },
+          {
+            "start": 260.82,
+            "end": 264.44,
+            "text": "Là où on a une infrastructure, il faut la configurer, la maintenir et justement la sécuriser."
+          },
+          {
+            "start": 265.83,
+            "end": 275.05,
+            "text": "Chose qui n'est pas nécessairement une compétence innée dans toutes les équipes, surtout dans les systèmes d'information qui sont présents depuis déjà plusieurs dizaines d'années."
+          }
+        ],
+        [
+          {
+            "start": 275.31,
+            "end": 277.77,
+            "text": "La cybersécurité, malheureusement, c'est quelque chose qui est très récent."
+          },
+          {
+            "start": 278.43,
+            "end": 284.04,
+            "text": "Ça fait très peu de temps que... qu'on s'y intéresse vraiment, que ça devient une préoccupation."
+          },
+          {
+            "start": 284.29,
+            "end": 288.75,
+            "text": "On le voit aujourd'hui dans les enjeux actuels, c'est un besoin."
+          },
+          {
+            "start": 288.89,
+            "end": 291.49,
+            "text": "La sécurité, c'est plus une option."
+          },
+          {
+            "start": 292.25,
+            "end": 293.37,
+            "text": "Ça devient une priorité."
+          },
+          {
+            "start": 293.37,
+            "end": 294.15,
+            "text": "Oui, ça devient une priorité."
+          },
+          {
+            "start": 294.27,
+            "end": 294.53,
+            "text": "Bah oui."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 294.53,
+            "end": 295.61,
+            "text": "Ça devient une priorité, on va dire, stratégique pour les entreprises."
+          },
+          {
+            "start": 296.07,
+            "end": 307.69,
+            "text": "Alors bon, je n'ai pas les chiffres en tête, mais on a vu récemment, dans l'actualité, des cyberattaques qui ont attaqué des boîtes oboises, troyennes, donc vraiment pas très très loin de chez nous."
+          },
+          {
+            "start": 308.57,
+            "end": 317.89,
+            "text": "Il y a eu aussi une intervention, les gendarmes sensibilisent aussi beaucoup sur justement ces actions de sensibilisation, sur ces enjeux-là."
+          },
+          {
+            "start": 318.37,
+            "end": 328.91,
+            "text": "Je crois qu'il y a eu une espèce de, comment on appelle ça, de rançon, de plus de 60 000 euros, 80 000, c'était assez élevé comme montant."
+          },
+          {
+            "start": 328.91,
+            "end": 330.04,
+            "text": "En tout cas, les pertes sont colossales."
+          }
+        ],
+        [
+          {
+            "start": 330.24,
+            "end": 338.16,
+            "text": "Et récemment, il y a eu l'attaque des supermarchés italiens, français aussi."
+          },
+          {
+            "start": 339.66,
+            "end": 340.46,
+            "text": "Alors tu vois..."
+          },
+          {
+            "start": 341.45,
+            "end": 356.21,
+            "text": "Explique-nous, parce que moi, de mon point de vue, tu sais, de néophyte, cyberattaque, les frigos congélateurs ne fonctionnaient plus, des centaines de kilos d'alimentation qui partent à la poubelle, donc c'est pas rien."
+          },
+          {
+            "start": 356.58,
+            "end": 361.12,
+            "text": "J'ai vu sur Instagram une fille qui montrait les rayons en Italie complètement vides."
+          },
+          {
+            "start": 362.69,
+            "end": 363.89,
+            "text": "En partie à cause de ça."
+          },
+          {
+            "start": 363.97,
+            "end": 365.47,
+            "text": "Bon, il y a la partie pétrole, mais c'est pas le sujet."
+          },
+          {
+            "start": 366.61,
+            "end": 367.21,
+            "text": "Donc voilà."
+          },
+          {
+            "start": 367.47,
+            "end": 371.29,
+            "text": "Est-ce que tu peux nous détailler un petit peu et nous donner ton regard là-dessus ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 371.29,
+            "end": 371.29,
+            "text": "Pas des contrôleurs."
+          },
+          {
+            "start": 371.29,
+            "end": 371.29,
+            "text": "En fait, c'était des..."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 371.29,
+            "end": 378.79,
+            "text": "C'est intéressant comme attaque parce que ça montre une attaque justement par une surface d'attaque externe."
+          },
+          {
+            "start": 379.13,
+            "end": 384.49,
+            "text": "En réalité, ce n'est pas réellement les frigos qui ont été piratés."
+          },
+          {
+            "start": 384.53,
+            "end": 392.39,
+            "text": "En fait, c'est un boîtier qui les contrôle entre eux, qui les connecte et qui permet via un logiciel à distance de pouvoir justement gérer la température, etc."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 393.45,
+            "end": 394.93,
+            "text": "Un logiciel européen, je crois."
+          },
+          {
+            "start": 395.03,
+            "end": 396.31,
+            "text": "Il est suédois ou..."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 396.32,
+            "end": 398.42,
+            "text": "Je t'avoue que je n'ai pas cette info, mais c'est probable."
+          },
+          {
+            "start": 399.94,
+            "end": 403.08,
+            "text": "Mais du coup, c'est pour ça qu'il y a eu plusieurs enseignes qui ont été impactées."
+          },
+          {
+            "start": 403.39,
+            "end": 410.43,
+            "text": "Par le biais de ce contrôleur, en réalité, ils ont pu du coup jouer avec la température et lancer une attaque massive en fait."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 410.43,
+            "end": 411.25,
+            "text": "C'est incroyable."
+          },
+          {
+            "start": 412.25,
+            "end": 415.64,
+            "text": "C'est incroyable et tellement préoccupant quand même."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 416.73,
+            "end": 424.23,
+            "text": "Je ne sais pas si c'était le même distributeur, mais apparemment, ça a aussi touché des laboratoires d'analyse sanguine."
+          },
+          {
+            "start": 424.73,
+            "end": 426.11,
+            "text": "Ça a touché du médical aussi."
+          },
+          {
+            "start": 427.3,
+            "end": 428.68,
+            "text": "C'est plutôt préoccupant."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 429.41,
+            "end": 429.81,
+            "text": "D'accord."
+          },
+          {
+            "start": 429.95,
+            "end": 430.13,
+            "text": "Bon..."
+          },
+          {
+            "start": 431.09,
+            "end": 448.16,
+            "text": "Alors, je pense, je pense, alors l'idée c'est d'en discuter, que l'IA a favorisé le développement de ces cyberattaques, a industrialisé, si vous voulez, parce que je pense qu'au début c'était, jusqu'à maintenant on va dire, c'était très artisanal."
+          },
+          {
+            "start": 448.61,
+            "end": 451.05,
+            "text": "On a l'image du mec avec sa capuche dans sa..."
+          },
+          {
+            "start": 451.05,
+            "end": 451.91,
+            "text": "Hein, voilà !"
+          },
+          {
+            "start": 452.11,
+            "end": 457.49,
+            "text": "Qui codait à la mano et tout ça, qui lançait ses attaques, on va dire, seul ou avec une petite équipe de hackers."
+          },
+          {
+            "start": 457.75,
+            "end": 460.75,
+            "text": "Aujourd'hui, avec l'IA, est-ce que ça accélère ?"
+          },
+          {
+            "start": 460.77,
+            "end": 464.15,
+            "text": "Est-ce que ça industrialise justement cette capacité de nuire ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 464.15,
+            "end": 464.15,
+            "text": "Ouais, c'est ça."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 464.46,
+            "end": 465.56,
+            "text": "Alors, je pense que l'IA..."
+          },
+          {
+            "start": 467.39,
+            "end": 469.15,
+            "text": "En fait, il y a toujours eu des automatismes."
+          },
+          {
+            "start": 469.45,
+            "end": 487.75,
+            "text": "Avant, il y avait un automatisme par ce qu'on appelait des réseaux de botnets ou alors des robots qui, pour un humain, justement, allaient scanner des adresses IP, etc. pour trouver des environnements malveillants ou vulnérables dans le but justement de pouvoir compromettre un site web, un système d'information ou quelque chose comme ça."
+          },
+          {
+            "start": 488.58,
+            "end": 497.25,
+            "text": "Maintenant, l'IA, ce que ça permet, c'est sur l'aspect technique, une personne qui ne connaît rien aujourd'hui... peut détourner une IA et lui demander de pirater pour lui."
+          },
+          {
+            "start": 498.13,
+            "end": 499.21,
+            "text": "Ça ouvre en fait..."
+          },
+          {
+            "start": 499.21,
+            "end": 507.3,
+            "text": "On l'a vu avec les impôts, c'est un jeune de 14 ans qui a été impliqué et... de ce qu'on a vu, c'est qu'il n'avait pas tant de compétences techniques que ça."
+          },
+          {
+            "start": 507.86,
+            "end": 517.92,
+            "text": "Donc on s'interroge sur justement comment on l'a vu avec là les nouveaux modèles justement de... des IA, que ce soit GPT-6 Astra ou Opus 5.5."
+          },
+          {
+            "start": 517.96,
+            "end": 523.68,
+            "text": "Maintenant ils mettent justement des garde-fous pour empêcher les questions trop techniques sur la cybersécurité."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 524.96,
+            "end": 525.7,
+            "text": "Ok, d'accord."
+          },
+          {
+            "start": 525.8,
+            "end": 529.74,
+            "text": "Bon, c'est un moyen de se protéger en tout cas et d'éviter de détourner l'outil."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 531.38,
+            "end": 533.56,
+            "text": "Les garde-fous sont quand même assez limités."
+          },
+          {
+            "start": 534.0,
+            "end": 543.03,
+            "text": "Dans le sens où moi j'ai été confronté récemment sur un projet où je faisais une analyse, un mini pentest."
+          },
+          {
+            "start": 543.85,
+            "end": 549.59,
+            "text": "Et du coup j'ai cloud qui me dit que ceci était détecté comme une attaque..."
+          },
+          {
+            "start": 552.4,
+            "end": 555.1,
+            "text": "Enfin non mais comme une potentielle attaque."
+          },
+          {
+            "start": 555.42,
+            "end": 560.34,
+            "text": "Et du coup si tu veux continuer, il faut que tu passes sur le modèle inférieur."
+          },
+          {
+            "start": 560.68,
+            "end": 565.48,
+            "text": "Donc à la place de Opus 5.5, j'ai eu Opus 5.3, un truc comme ça."
+          },
+          {
+            "start": 566.32,
+            "end": 574.89,
+            "text": "Et finalement il m'a quand même fait mon POC, mon proof of concept de vulnérabilité, pour tester la faille."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 574.89,
+            "end": 574.89,
+            "text": "Ouais."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 576.7,
+            "end": 577.34,
+            "text": "Ok, alors..."
+          },
+          {
+            "start": 577.34,
+            "end": 579.72,
+            "text": "Là tu m'as perdu là."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 579.72,
+            "end": 588.59,
+            "text": "En fait, c'est surtout sur les gros modèles qui sortent aujourd'hui, on se rend compte qu'ils sont capables de trouver des vulnérabilités, des failles que nous, humains, on ne serait pas capables."
+          },
+          {
+            "start": 589.0,
+            "end": 591.82,
+            "text": "Pour éviter justement d'industrialiser..."
+          },
+          {
+            "start": 592.51,
+            "end": 611.5,
+            "text": "Et d'automatiser des gros modèles comme ça pour la détection, même de la création de malware ou failles. de Et du coup il y a des systèmes qui vont bloquer la requête et dire, si jamais tu veux vraiment avoir ton POC, ton proof of concept, tu vas passer par un modèle inférieur."
+          },
+          {
+            "start": 611.79,
+            "end": 617.1,
+            "text": "La réponse sera peut-être moins pertinente, mais elle sera quand même... trop détaillée, je trouve."
+          },
+          {
+            "start": 618.55,
+            "end": 624.37,
+            "text": "Et ces GPT, là-dessus, qui ont une approche très différente de cloud, c'est qu'ils ont mis ce qu'ils appellent le jailbreak."
+          },
+          {
+            "start": 625.08,
+            "end": 630.55,
+            "text": "Ça veut dire qu'en gros, si tu veux poser des questions cyber à ChatGPT, il faut être une entreprise de la sécurité, etc."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 631.63,
+            "end": 632.41,
+            "text": "C'est déjà pas mal."
+          },
+          {
+            "start": 632.99,
+            "end": 638.97,
+            "text": "C'est un genre de certification ou de badge d'accès d'utilisation en fait, de certaines fonctionnalités."
+          },
+          {
+            "start": 639.66,
+            "end": 640.5,
+            "text": "C'est pas mal."
+          },
+          {
+            "start": 640.96,
+            "end": 642.18,
+            "text": "C'est un bon début, ouais."
+          }
+        ],
+        [
+          {
+            "start": 643.11,
+            "end": 647.43,
+            "text": "Bon alors, on a parlé des menaces, de l'ambiance, pas très folichonne."
+          },
+          {
+            "start": 649.03,
+            "end": 651.65,
+            "text": "Maintenant, comment est-ce qu'on se prépare ?"
+          },
+          {
+            "start": 651.71,
+            "end": 666.07,
+            "text": "Tu le disais tout à l'heure, Axel, c'est assez nouveau dans les entreprises et bien entendu, tout ça, ça arrive après l'usage massif des outils, enfin le numérique qu'on connaît depuis les années 80, on va dire."
+          },
+          {
+            "start": 666.25,
+            "end": 667.71,
+            "text": "Je grossis le trait, mais c'est un peu ça quoi..."
+          },
+          {
+            "start": 669.36,
+            "end": 675.4,
+            "text": "Pour autant, l'éducation à la cybersécurité, on en est vraiment au balbutiement, au début."
+          },
+          {
+            "start": 676.29,
+            "end": 678.51,
+            "text": "Aussi bien au niveau personnel que professionnel."
+          },
+          {
+            "start": 679.02,
+            "end": 683.86,
+            "text": "Et pourtant, on voit bien qu'on en a besoin et c'est, si tu veux, le premier rempart."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 684.97,
+            "end": 686.77,
+            "text": "Ouais, je suis d'accord là-dessus."
+          },
+          {
+            "start": 687.11,
+            "end": 691.01,
+            "text": "Mais aujourd'hui, je trouve que sur cette année..."
+          },
+          {
+            "start": 691.33,
+            "end": 692.83,
+            "text": "On parle quand même de la sécurité."
+          },
+          {
+            "start": 693.07,
+            "end": 694.47,
+            "text": "On le voit à la télé, on le voit..."
+          },
+          {
+            "start": 694.47,
+            "end": 699.16,
+            "text": "C'est au cœur de l'actualité parce que ça fait parler et c'est une menace qui est réelle."
+          },
+          {
+            "start": 700.37,
+            "end": 700.99,
+            "text": "On le subit."
+          },
+          {
+            "start": 700.99,
+            "end": 701.57,
+            "text": "Ah oui, c'est ça exactement."
+          },
+          {
+            "start": 701.99,
+            "end": 705.71,
+            "text": "On le voit et je pense que les entreprises aussi se rendent compte de..."
+          },
+          {
+            "start": 705.71,
+            "end": 708.18,
+            "text": "On dit que la France, on est en retard, etc."
+          },
+          {
+            "start": 708.38,
+            "end": 709.56,
+            "text": "Mais en réalité, c'est tout le monde qui est en retard."
+          },
+          {
+            "start": 709.72,
+            "end": 713.05,
+            "text": "On s'est fait prendre de court justement par..."
+          },
+          {
+            "start": 713.05,
+            "end": 716.09,
+            "text": "On a eu beaucoup cette mentalité de ça n'arrive qu'aux autres. d'autres."
+          },
+          {
+            "start": 716.4,
+            "end": 720.74,
+            "text": "En réalité quand ça nous arrive, on se retrouve les deux pieds dedans."
+          }
+        ],
+        [
+          {
+            "start": 723.71,
+            "end": 730.68,
+            "text": "Donc malheureusement c'est une menace qui est réelle, encore plus avec l'IA justement qui permet de faciliter ces menaces."
+          },
+          {
+            "start": 730.89,
+            "end": 737.62,
+            "text": "Mais du coup je pense que l'enjeu qui va venir ça va être comment on peut aussi utiliser les IA pour se protéger en réalité."
+          },
+          {
+            "start": 738.12,
+            "end": 739.84,
+            "text": "Faire de la détection justement, etc."
+          },
+          {
+            "start": 741.13,
+            "end": 747.43,
+            "text": "C'est savoir aussi dans la partie défense, tirer parti de l'IA pour justement améliorer la défense."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 748.83,
+            "end": 749.15,
+            "text": "Ok."
+          },
+          {
+            "start": 749.93,
+            "end": 751.35,
+            "text": "Alors moi, je vois deux niveaux."
+          },
+          {
+            "start": 751.35,
+            "end": 752.11,
+            "text": "Baptiste ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 752.11,
+            "end": 752.41,
+            "text": "Ouais."
+          },
+          {
+            "start": 753.27,
+            "end": 761.69,
+            "text": "Après je pense qu'il y a quand même un changement de mentalité dans le sens où la cybersécurité ça a toujours été, en tout cas au niveau des entreprises, un point important."
+          },
+          {
+            "start": 762.82,
+            "end": 769.19,
+            "text": "C'est plutôt que, du point de vue public, ça a été démocratisé, ça a été ouvert."
+          },
+          {
+            "start": 769.73,
+            "end": 780.38,
+            "text": "Et il y a aussi le fait que avant, il y avait des points de friction à dire qu'on s'était fait pirater."
+          },
+          {
+            "start": 780.88,
+            "end": 788.7,
+            "text": "Et peut-être que là, les gens commencent à s'ouvrir un peu et parler un peu de leur expérience à ce niveau."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 789.06,
+            "end": 791.23,
+            "text": "Parce que c'était la honte. de se faire pirater ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 791.3,
+            "end": 793.2,
+            "text": "Bah c'est sur la réputation..."
+          },
+          {
+            "start": 793.2,
+            "end": 794.29,
+            "text": "Ah"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 794.29,
+            "end": 798.69,
+            "text": "La honte ou surtout aussi se dire qu'on n'est pas très fort, qu'on n'est pas très professionnel, c'est pas..."
+          },
+          {
+            "start": 799.64,
+            "end": 801.24,
+            "text": "Ça donne pas une bonne image d'entreprise."
+          },
+          {
+            "start": 801.4,
+            "end": 806.4,
+            "text": "Du coup, je pense que cette barrière commence un peu à s'effondrer."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 806.76,
+            "end": 808.08,
+            "text": "Bon, c'est un petit peu..."
+          },
+          {
+            "start": 808.08,
+            "end": 810.36,
+            "text": "C'est un aveu de faiblesse quelque part."
+          },
+          {
+            "start": 810.42,
+            "end": 817.73,
+            "text": "De dire bon voilà, on s'est fait pirater, donc on n'avait pas en fait toutes les protections pour assurer la sécurité de données."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 817.73,
+            "end": 817.73,
+            "text": "Je ne suis pas vraiment d'accord."
+          },
+          {
+            "start": 818.36,
+            "end": 827.49,
+            "text": "Parce si que on prend les statistiques, je veux pas dire de bêtises, mais je sais qu'au moins plus de 85%, je pense qu'on se rapproche même des 90, les attaques sont un point d'entrée humain."
+          },
+          {
+            "start": 828.67,
+            "end": 831.29,
+            "text": "Comme on dit, la machine elle ne se trompe pas malheureusement."
+          },
+          {
+            "start": 831.83,
+            "end": 834.71,
+            "text": "Mais l'humain, on a tous... l'erreur est humaine."
+          },
+          {
+            "start": 837.12,
+            "end": 838.36,
+            "text": "Voilà, les post-its sur le bureau."
+          },
+          {
+            "start": 838.46,
+            "end": 839.54,
+            "text": "Non, mais c'est un exemple parfait."
+          },
+          {
+            "start": 839.8,
+            "end": 845.28,
+            "text": "C'est beaucoup moins démocratisé, ça se fait beaucoup moins en France, mais aux States, c'est beaucoup plus présent."
+          }
+        ],
+        [
+          {
+            "start": 845.48,
+            "end": 857.72,
+            "text": "Les attaques physiques et par ingénierie sociale, où une personne va se rendre directement, faire du repérage des mois à l'avance avant de passer à l'attaque et va justement se jeter autour des écrans, etc. voir s'il n'y a pas un bruit de passe."
+          },
+          {
+            "start": 858.37,
+            "end": 861.07,
+            "text": "Ça, c'est de l'attaque, c'est du pentest en fait."
+          },
+          {
+            "start": 861.31,
+            "end": 864.69,
+            "text": "La personne vient physiquement tester les vulnérabilités de l'entreprise."
+          },
+          {
+            "start": 864.79,
+            "end": 864.91,
+            "text": "Voilà."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 864.91,
+            "end": 866.16,
+            "text": "Bon alors, ça fait deux fois que tu emploies le terme."
+          },
+          {
+            "start": 866.5,
+            "end": 867.64,
+            "text": "Là, t'es avec des néophytes."
+          },
+          {
+            "start": 868.15,
+            "end": 868.95,
+            "text": "Il faut s'adapter."
+          },
+          {
+            "start": 869.07,
+            "end": 870.49,
+            "text": "Alors c'est quoi, \"pentest\" ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 870.49,
+            "end": 870.49,
+            "text": "Faut s'adapter."
+          },
+          {
+            "start": 870.99,
+            "end": 872.39,
+            "text": "Pentest, c'est test de pénétration."
+          },
+          {
+            "start": 872.55,
+            "end": 879.33,
+            "text": "C'est vraiment, dans le terme du hacking, en fait, c'est vouloir rentrer dans une zone à laquelle on n'a pas accès."
+          },
+          {
+            "start": 882.3,
+            "end": 883.07,
+            "text": "C'est ça, physique."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 883.07,
+            "end": 883.07,
+            "text": "OK, d'accord."
+          },
+          {
+            "start": 883.07,
+            "end": 883.07,
+            "text": "Donc là, c'est un pentest physique."
+          },
+          {
+            "start": 883.43,
+            "end": 883.75,
+            "text": "OK."
+          },
+          {
+            "start": 883.83,
+            "end": 889.09,
+            "text": "Et la faille, du coup, c'est, comme tu dis, c'est un mot de passe qui traîne, c'est un ordinateur allumé."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 889.48,
+            "end": 893.38,
+            "text": "Une porte laissée ouverte qui ne devrait pas, un badge qui traîne, quelque chose."
+          },
+          {
+            "start": 893.6,
+            "end": 897.36,
+            "text": "Ou même par politesse, tenir la porte à quelqu'un alors qu'elle n'est pas de l'entreprise."
+          },
+          {
+            "start": 897.89,
+            "end": 901.85,
+            "text": "Tout ça, c'est des facteurs qui sont une vulnérabilité."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 901.85,
+            "end": 904.46,
+            "text": "Donc, règle numéro un, c'est être mal élevé, pas tenir la porte."
+          },
+          {
+            "start": 904.92,
+            "end": 909.18,
+            "text": "C'est vérifier que la personne est habilité."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 909.18,
+            "end": 909.18,
+            "text": "Non, non, non, non."
+          },
+          {
+            "start": 909.18,
+            "end": 909.18,
+            "text": "C'est ça, oui, c'est ça."
+          },
+          {
+            "start": 909.38,
+            "end": 910.44,
+            "text": "Ah bah, tu t'appelles comment ?"
+          },
+          {
+            "start": 910.62,
+            "end": 911.4,
+            "text": "T'es dans quel service ?"
+          },
+          {
+            "start": 911.88,
+            "end": 913.94,
+            "text": "Faut faire attention, la personne peut aussi mentir, c'est pour ça."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 914.56,
+            "end": 918.32,
+            "text": "On ne va pas faire un test de vérité sur le palier."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 918.32,
+            "end": 918.32,
+            "text": "Non, non, mais justement..."
+          },
+          {
+            "start": 918.43,
+            "end": 924.39,
+            "text": "Après, comme je dis, faut pas non plus devenir parano face à... face justement à l'inconnu."
+          },
+          {
+            "start": 924.61,
+            "end": 928.01,
+            "text": "Mais dans une petite entreprise, entre guillemets, bah on sait qui travaille là, quoi."
+          },
+          {
+            "start": 928.25,
+            "end": 930.69,
+            "text": "C'est plus dans les grosses entreprises, justement, où c'est..."
+          },
+          {
+            "start": 931.19,
+            "end": 934.58,
+            "text": "Je pense que c'est très compliqué de mettre en œuvre des vérifications comme ça."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 935.68,
+            "end": 936.54,
+            "text": "Ok, très bien."
+          },
+          {
+            "start": 936.98,
+            "end": 940.96,
+            "text": "Écoutez, moi, je pense que c'est plutôt pas mal comme sujet d'introduction."
+          },
+          {
+            "start": 942.26,
+            "end": 946.48,
+            "text": "Moi, j'aimerais bien qu'on aille un peu plus loin, donc avant de passer au prochain épisode, du coup."
+          },
+          {
+            "start": 947.76,
+            "end": 953.26,
+            "text": "Là, tu as commencé à donner quelques éléments, quelques solutions à mettre en place."
+          },
+          {
+            "start": 954.48,
+            "end": 958.9,
+            "text": "Baptiste aussi, toi, côté cloud, qu'est-ce que tu peux proposer comme solution ?"
+          },
+          {
+            "start": 961.27,
+            "end": 968.75,
+            "text": "Pour commencer, je veux dire que quand on commence à s'intéresser à ce sujet, et moi je me mets à la place dirigeant, d'un par quoi je commence ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 969.72,
+            "end": 978.64,
+            "text": "Bah côté clade, c'est plutôt assez standard dans le fait où nous, on est propriétaire de nos serveurs."
+          },
+          {
+            "start": 978.94,
+            "end": 981.16,
+            "text": "On les loue, mais c'est nous qui les gérons."
+          },
+          {
+            "start": 981.36,
+            "end": 984.46,
+            "text": "Et du coup, une fois qu'on en a sécurisé un..."
+          },
+          {
+            "start": 984.77,
+            "end": 989.91,
+            "text": "En fait, c'est un peu un modèle et sur ce modèle-là, on peut tous les sécuriser, tu vois."
+          },
+          {
+            "start": 989.99,
+            "end": 992.41,
+            "text": "C'est assez, c'est relativement facile."
+          },
+          {
+            "start": 994.49,
+            "end": 999.55,
+            "text": "Par contre, il y a l'inconvénient des budgets des clients."
+          },
+          {
+            "start": 1002.51,
+            "end": 1004.93,
+            "text": "En fait, si tu veux, le serveur, il va se découper en plusieurs couches."
+          }
+        ],
+        [
+          {
+            "start": 1006.23,
+            "end": 1011.21,
+            "text": "Nous, avec notre hébergement, on prend en compte la couche infrastructure. infrastructure."
+          },
+          {
+            "start": 1012.67,
+            "end": 1014.31,
+            "text": "Mais après, il y a la couche applicative."
+          },
+          {
+            "start": 1014.35,
+            "end": 1021.19,
+            "text": "Et la couche applicative, elle va dépendre un peu de l'évolution et des budgets que le client veut y mettre."
+          },
+          {
+            "start": 1022.32,
+            "end": 1026.86,
+            "text": "Donc, pour essayer d'expliquer la couche applicative, ça va être par exemple sous Windows."
+          },
+          {
+            "start": 1027.04,
+            "end": 1033.39,
+            "text": "Enfin, sur les serveurs, on a un système d'exploitation."
+          }
+        ],
+        [
+          {
+            "start": 1035.2,
+            "end": 1038.0,
+            "text": "Donc, par exemple, Windows, Ubuntu ou Mac."
+          },
+          {
+            "start": 1038.14,
+            "end": 1046.95,
+            "text": "Donc là, c'est OS. un Et donc, cette couche-là, on la prend en charge."
+          },
+          {
+            "start": 1046.97,
+            "end": 1047.89,
+            "text": "C'est standard pour tout le monde."
+          },
+          {
+            "start": 1048.86,
+            "end": 1053.08,
+            "text": "Par contre, l'application, ça va dépendre de ce que le client va faire."
+          },
+          {
+            "start": 1053.18,
+            "end": 1061.66,
+            "text": "Et dans cette application, il va y avoir des modules, des langages PHP ou des frameworks qui, eux, il faut aussi les mettre à jour."
+          },
+          {
+            "start": 1061.78,
+            "end": 1069.76,
+            "text": "Et le coût de maintenance pour mettre à jour ce genre d'application, c'est plus important que l'OS."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 1069.76,
+            "end": 1069.76,
+            "text": "L'OS, d'accord."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 1071.05,
+            "end": 1071.55,
+            "text": "Ok, ok."
+          },
+          {
+            "start": 1071.97,
+            "end": 1077.97,
+            "text": "D'ailleurs, il y a dix jours, deux semaines, toi, tu as dû justement remettre à jour le PHP, c'est ça ?"
+          },
+          {
+            "start": 1078.11,
+            "end": 1078.19,
+            "text": "Oui, j'ai fait."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Baptiste",
+      "paragraphs": [
+        [
+          {
+            "start": 1078.19,
+            "end": 1078.2,
+            "text": "Tout à fait."
+          },
+          {
+            "start": 1078.28,
+            "end": 1084.8,
+            "text": "Il y a deux semaines, il y a eu une faille majeure sur PHP qui a touché 80% du web."
+          },
+          {
+            "start": 1087.7,
+            "end": 1097.12,
+            "text": "Et du coup, pour les vieux sites qui ne sont pas forcément maintenus à jour, ça demande de passer par une phase de développement."
+          },
+          {
+            "start": 1098.4,
+            "end": 1112.36,
+            "text": "Ce n'est pas aussi facile que juste mettre à jour un... enfin un OS, parce que dans le développement il y a des trucs qui peuvent casser, c'est très couplé."
+          },
+          {
+            "start": 1114.14,
+            "end": 1118.95,
+            "text": "Et du coup c'est compliqué, c'est plus difficile à mettre à jour."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 1119.29,
+            "end": 1119.57,
+            "text": "Ok."
+          },
+          {
+            "start": 1120.87,
+            "end": 1122.25,
+            "text": "Tiens, je me tourne vers toi Axel."
+          },
+          {
+            "start": 1122.31,
+            "end": 1129.43,
+            "text": "Quelles sont les premières étapes si on souhaite sécuriser, alors pas forcément cloud, mais plutôt dans ton domaine d'application."
+          },
+          {
+            "start": 1130.65,
+            "end": 1132.17,
+            "text": "Quelles sont tes premières recommandations ?"
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 1132.83,
+            "end": 1140.23,
+            "text": "Eh bien déjà si on est une entreprise, je pense qu'il ne faut pas avoir peur de se tourner vers des professionnels de la sécurité."
+          },
+          {
+            "start": 1140.61,
+            "end": 1151.25,
+            "text": "Je sais que pendant longtemps, moi j'ai eu un petit peu cette vision que les entreprises qui avaient un système d'information interne se reposaient sur leurs équipes et pensaient que c'était suffisant."
+          },
+          {
+            "start": 1153.26,
+            "end": 1158.18,
+            "text": "Même si je pense qu'aujourd'hui ils sont conscients justement de l'importance de la cyber."
+          },
+          {
+            "start": 1159.34,
+            "end": 1164.76,
+            "text": "Et donc faire appel à des experts c'est pas entre guillemets avouer une faiblesse ou quoi que ce soit."
+          }
+        ],
+        [
+          {
+            "start": 1165.15,
+            "end": 1172.29,
+            "text": "C'est aussi accepter qu'on a besoin d'avoir ce regard extérieur sur son entreprise."
+          },
+          {
+            "start": 1172.58,
+            "end": 1177.28,
+            "text": "Une personne entre guillemets qui aussi n'aura pas audité une entreprise c'est simple."
+          },
+          {
+            "start": 1177.72,
+            "end": 1180.9,
+            "text": "Faire un audit interne, le problème c'est qu'on n'est pas sûr qu'on ait un jugement qui soit neutre."
+          },
+          {
+            "start": 1181.62,
+            "end": 1184.76,
+            "text": "Une personne externe aura forcément un jugement neutre, elle connaît pas l'entreprise, voilà."
+          },
+          {
+            "start": 1185.21,
+            "end": 1187.75,
+            "text": "C'est le plus gros point d'avantage, je pense."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 1189.58,
+            "end": 1191.94,
+            "text": "Ok, donc tu recommandes de commencer par un audit."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Axel",
+      "paragraphs": [
+        [
+          {
+            "start": 1192.79,
+            "end": 1200.87,
+            "text": "Par un audit, c'est ça, et même si on est en interne et qu'on gère la sécurité, c'est faire un constat des vulnérabilités qu'on peut observer."
+          },
+          {
+            "start": 1201.19,
+            "end": 1205.73,
+            "text": "C'est, entre guillemets, la base aussi, justement, de la cybersécurité."
+          },
+          {
+            "start": 1205.87,
+            "end": 1216.0,
+            "text": "C'est au moment où on va mettre en place quelque chose, où on étudier va justement une solution, c'est étudier les vulnérabilités et faire une analyse de risque, donc la vraisemblance par la menace."
+          }
+        ]
+      ]
+    },
+    {
+      "speaker": "Eden",
+      "paragraphs": [
+        [
+          {
+            "start": 1218.96,
+            "end": 1222.84,
+            "text": "Eh bien c'est la fin de cet épisode, merci de l'avoir écouté jusqu'au bout."
+          },
+          {
+            "start": 1222.9,
+            "end": 1227.28,
+            "text": "On espère que ce qu'on vous a partagé ensemble vous a intéressé, vous a plu."
+          },
+          {
+            "start": 1227.84,
+            "end": 1235.33,
+            "text": "Et on n'a plus qu'à vous souhaiter une bonne fin de journée, une bonne après-midi, une bonne soirée, et à vous donner rendez-vous pour le prochain épisode de DevNote."
+          }
+        ],
+        [
+          {
+            "start": 1235.77,
+            "end": 1236.17,
+            "text": "Salut !"
+          }
+        ]
+      ]
+    }
+  ]
+}
